@@ -1,5 +1,3 @@
-# Current Scanners
-
 1. [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) --> [pubmed.js](https://github.com/ceberous/AutismMastadonBot/blob/master/SCANNERS/pubmed.js)
 2. [/r/Science](https://www.reddit.com/r/science/) --> [subreddit.js](https://github.com/ceberous/AutismMastadonBot/blob/master/SCANNERS/subreddit.js)
 3. [AAIDD Journals](http://www.aaiddjournals.org) --> [aaiddjournals.js](https://github.com/ceberous/AutismMastadonBot/blob/master/SCANNERS/aaiddjournals.js)
